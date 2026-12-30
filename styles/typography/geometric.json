@@ -1,0 +1,39 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 3,
+  "title": "Geometric",
+  "slug": "geometric",
+  "settings": {
+    "typography": {
+      "fontFamilies": [
+        {
+          "slug": "system",
+          "name": "System",
+          "fontFamily": "Arial, Helvetica, sans-serif"
+        },
+        {
+          "slug": "mono",
+          "name": "Monospace",
+          "fontFamily": "ui-monospace, monospace"
+        },
+        {
+          "slug": "geometric",
+          "name": "Geometric",
+          "fontFamily": "Avenir, Montserrat, Corbel, 'URW Gothic', source-sans-pro, sans-serif"
+        }
+      ]
+    }
+  },
+  "styles": {
+    "elements": {
+      "heading": {
+        "typography": {
+          "fontFamily": "var:preset|font-family|geometric"
+        }
+      }
+    },
+    "typography": {
+      "fontFamily": "var:preset|font-family|geometric"
+    }
+  }
+}

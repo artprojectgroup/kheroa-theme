@@ -1,0 +1,39 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 3,
+  "title": "Humanist",
+  "slug": "humanist",
+  "settings": {
+    "typography": {
+      "fontFamilies": [
+        {
+          "slug": "system",
+          "name": "System",
+          "fontFamily": "Arial, Helvetica, sans-serif"
+        },
+        {
+          "slug": "mono",
+          "name": "Monospace",
+          "fontFamily": "ui-monospace, monospace"
+        },
+        {
+          "slug": "humanist",
+          "name": "Humanist",
+          "fontFamily": "Seravek, 'Gill Sans Nova', Ubuntu, Calibri, 'DejaVu Sans', source-sans-pro, sans-serif"
+        }
+      ]
+    }
+  },
+  "styles": {
+    "elements": {
+      "heading": {
+        "typography": {
+          "fontFamily": "var:preset|font-family|humanist"
+        }
+      }
+    },
+    "typography": {
+      "fontFamily": "var:preset|font-family|humanist"
+    }
+  }
+}

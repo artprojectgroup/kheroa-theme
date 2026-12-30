@@ -1,0 +1,8 @@
+<?xml version="1.0"?>
+<wpml-config>
+ <custom-types>
+  <custom-type translate="1">wp_template</custom-type>
+  <custom-type translate="1">wp_template_part</custom-type>
+  <custom-type translate="1">wp_navigation</custom-type>
+ </custom-types>
+</wpml-config>

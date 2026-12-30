@@ -1,0 +1,580 @@
+# Copyright (C) 2026 Art Project Group
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: kheroa\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: es_ES\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: kheroa\n"
+
+#: style.css
+msgid "Kheroa"
+msgstr "Kheroa"
+
+#: style.css
+msgid "An open, lightweight block theme built with native WordPress controls."
+msgstr "Tema de bloques ligero y abierto, construido con los controles nativos de WordPress."
+
+#: style.css
+msgid "Art Project Group"
+msgstr "Art Project Group"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Background"
+msgstr "Fondo"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Text"
+msgstr "Texto"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Accent"
+msgstr "Acento"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Surface"
+msgstr "Superficie"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Muted text"
+msgstr "Texto secundario"
+
+#: theme.json
+msgctxt "Color name"
+msgid "Borders"
+msgstr "Bordes"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Small"
+msgstr "Pequeño"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Normal"
+msgstr "Normal"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Subheading"
+msgstr "Subtítulo"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Heading"
+msgstr "Título"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Hero"
+msgstr "Portada"
+
+#: theme.json
+msgctxt "Font family name"
+msgid "System"
+msgstr "Sistema"
+
+#: theme.json
+msgctxt "Font family name"
+msgid "Monospace"
+msgstr "Monoespaciada"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Small"
+msgstr "Pequeño"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Medium"
+msgstr "Mediano"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Large"
+msgstr "Grande"
+
+#: theme.json
+msgctxt "Space size name"
+msgid "Section"
+msgstr "Sección"
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Full width · without automatic title"
+msgstr "Ancho completo · sin título automático"
+
+#: theme.json
+msgctxt "Custom template name"
+msgid "Blank · without header or footer"
+msgstr "En blanco · sin cabecera ni pie"
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Header"
+msgstr "Cabecera"
+
+#: theme.json
+msgctxt "Template part name"
+msgid "Footer"
+msgstr "Pie"
+
+#: functions.php:27
+msgid "Photograph below on mobile"
+msgstr "Foto debajo en móvil"
+
+#: functions.php:28
+msgid "Kheroa layouts"
+msgstr "Diseños Kheroa"
+
+#: patterns/404.php
+msgctxt "Pattern title"
+msgid "Page not found"
+msgstr "Página no encontrada"
+
+#: patterns/404.php
+msgctxt "Pattern description"
+msgid "Translatable content for the 404 template."
+msgstr "Contenido traducible de la plantilla 404."
+
+#: patterns/404.php:19
+msgid "Page not found"
+msgstr "Página no encontrada"
+
+#: patterns/404.php:23
+msgid "The page you are looking for does not exist or has moved. Try a search instead."
+msgstr "La página que buscas no existe o ha cambiado de dirección. Prueba a buscar lo que necesitas."
+
+#: patterns/footer.php
+msgctxt "Pattern title"
+msgid "Kheroa footer"
+msgstr "Pie Kheroa"
+
+#: patterns/footer.php patterns/header.php
+msgctxt "Pattern description"
+msgid "An editable layout using dynamic WordPress site identity."
+msgstr "Diseño editable que usa la identidad del sitio configurada en WordPress."
+
+#: patterns/header.php
+msgctxt "Pattern title"
+msgid "Kheroa header"
+msgstr "Cabecera Kheroa"
+
+#: styles/colors/dark.json
+msgctxt "Style variation name"
+msgid "Dark"
+msgstr "Oscuro"
+
+#: styles/colors/forest.json
+msgctxt "Style variation name"
+msgid "Forest"
+msgstr "Bosque"
+
+#: styles/colors/high-contrast.json
+msgctxt "Style variation name"
+msgid "High contrast"
+msgstr "Alto contraste"
+
+#: styles/colors/warm.json
+msgctxt "Style variation name"
+msgid "Warm"
+msgstr "Cálido"
+
+#: styles/typography/editorial.json
+msgctxt "Style variation name"
+msgid "Editorial"
+msgstr "Editorial"
+
+#: styles/typography/geometric.json
+msgctxt "Style variation name"
+msgid "Geometric"
+msgstr "Geométrica"
+
+#: styles/typography/humanist.json
+msgctxt "Style variation name"
+msgid "Humanist"
+msgstr "Humanista"
+
+#: styles/typography/editorial.json
+msgctxt "Font family name"
+msgid "Serif"
+msgstr "Serif"
+
+#: styles/typography/geometric.json
+msgctxt "Font family name"
+msgid "Geometric"
+msgstr "Geométrica"
+
+#: styles/typography/humanist.json
+msgctxt "Font family name"
+msgid "Humanist"
+msgstr "Humanista"
+
+#: styles/sections/section-accent.json
+msgctxt "Style variation name"
+msgid "Accent section"
+msgstr "Sección de acento"
+
+#: styles/sections/section-inverse.json
+msgctxt "Style variation name"
+msgid "Inverse section"
+msgstr "Sección invertida"
+
+#: styles/sections/section-surface.json
+msgctxt "Style variation name"
+msgid "Surface section"
+msgstr "Sección de superficie"
+
+#: patterns/cta.php
+msgctxt "Pattern title"
+msgid "Call to action"
+msgstr "Llamada a la acción"
+
+#: patterns/cta.php
+msgctxt "Pattern description"
+msgid "A coloured section that asks the reader to take one action."
+msgstr "Sección de color que pide al lector una sola acción."
+
+#: patterns/faq.php
+msgctxt "Pattern title"
+msgid "Frequently asked questions"
+msgstr "Preguntas frecuentes"
+
+#: patterns/faq.php
+msgctxt "Pattern description"
+msgid "Questions and answers with native disclosure blocks: readable by screen readers, search engines and AI assistants."
+msgstr "Preguntas y respuestas con bloques Detalles nativos, que leen bien los lectores de pantalla, los buscadores y los asistentes de IA."
+
+#: patterns/features.php
+msgctxt "Pattern title"
+msgid "Three features"
+msgstr "Tres ventajas"
+
+#: patterns/features.php
+msgctxt "Pattern description"
+msgid "Three columns with a heading and a short text each."
+msgstr "Tres columnas, cada una con un título y un texto breve."
+
+#: patterns/hero.php
+msgctxt "Pattern title"
+msgid "Hero with call to action"
+msgstr "Portada con llamada a la acción"
+
+#: patterns/hero.php
+msgctxt "Pattern description"
+msgid "A page opening with the main heading, a short summary and two buttons. Use it with the Full width template, which has no automatic title."
+msgstr "Inicio de página con el título principal, un resumen breve y dos botones. Úsalo con la plantilla Ancho completo, que no añade el título automático."
+
+#: patterns/latest-posts.php
+msgctxt "Pattern title"
+msgid "Latest posts"
+msgstr "Últimas entradas"
+
+#: patterns/latest-posts.php
+msgctxt "Pattern description"
+msgid "The three most recent posts with their title, date and excerpt."
+msgstr "Las tres entradas más recientes con su título, fecha y extracto."
+
+#: patterns/numbers.php
+msgctxt "Pattern title"
+msgid "Key figures"
+msgstr "Cifras clave"
+
+#: patterns/numbers.php
+msgctxt "Pattern description"
+msgid "Three figures with a short label each."
+msgstr "Tres cifras, cada una con una etiqueta breve."
+
+#: patterns/pricing.php
+msgctxt "Pattern title"
+msgid "Pricing table"
+msgstr "Tabla de precios"
+
+#: patterns/pricing.php
+msgctxt "Pattern description"
+msgid "Three plans with their price, what is included and a button."
+msgstr "Tres planes con su precio, lo que incluyen y un botón."
+
+#: patterns/steps.php
+msgctxt "Pattern title"
+msgid "Process in steps"
+msgstr "Proceso por pasos"
+
+#: patterns/steps.php
+msgctxt "Pattern description"
+msgid "How you work, as a numbered list the reader can follow."
+msgstr "Cómo trabajas, en una lista numerada fácil de seguir."
+
+#: patterns/testimonials.php
+msgctxt "Pattern title"
+msgid "Testimonials"
+msgstr "Testimonios"
+
+#: patterns/testimonials.php
+msgctxt "Pattern description"
+msgid "Two quotes from clients, with their name and role."
+msgstr "Dos citas de clientes con su nombre y cargo."
+
+#: patterns/cta.php
+msgid "Ready to start?"
+msgstr "¿Empezamos?"
+
+#: patterns/cta.php
+msgid "Tell the reader what happens after they click, and how long it takes."
+msgstr "Cuenta al lector qué pasa cuando hace clic y cuánto tarda."
+
+#: patterns/cta.php
+msgid "Contact us"
+msgstr "Contacta"
+
+#: patterns/faq.php
+msgid "What does the first question ask?"
+msgstr "¿Qué plantea la primera pregunta?"
+
+#: patterns/faq.php
+msgid "Answer it directly in the first sentence, then add the detail. Short, complete answers are the ones search engines and AI assistants quote."
+msgstr "Respóndela en la primera frase y después añade el detalle. Los buscadores y los asistentes de IA citan las respuestas breves y completas."
+
+#: patterns/faq.php
+msgid "How long does it take?"
+msgstr "¿Cuánto se tarda?"
+
+#: patterns/faq.php
+msgid "Give a real range and what it depends on."
+msgstr "Da un plazo real y explica de qué depende."
+
+#: patterns/faq.php
+msgid "How much does it cost?"
+msgstr "¿Cuánto cuesta?"
+
+#: patterns/faq.php
+msgid "Give a price or a starting price, and what is included."
+msgstr "Indica el precio, o desde cuánto, y qué incluye."
+
+#: patterns/features.php
+msgid "What you get"
+msgstr "Lo que consigues"
+
+#: patterns/features.php
+msgid "First benefit"
+msgstr "Primera ventaja"
+
+#: patterns/features.php
+msgid "Describe the result for the reader, not the feature. One idea per column."
+msgstr "Describe el resultado para el lector, no la característica. Una idea por columna."
+
+#: patterns/features.php
+msgid "Second benefit"
+msgstr "Segunda ventaja"
+
+#: patterns/features.php
+msgid "Keep each text to two or three lines so the columns stay balanced."
+msgstr "Limita cada texto a dos o tres líneas para que las columnas queden equilibradas."
+
+#: patterns/features.php
+msgid "Third benefit"
+msgstr "Tercera ventaja"
+
+#: patterns/features.php
+msgid "Columns stack on small screens in the order you read them."
+msgstr "En pantallas pequeñas las columnas se apilan en el orden de lectura."
+
+#: patterns/hero.php
+msgid "A clear promise in one line"
+msgstr "Una promesa clara en una línea"
+
+#: patterns/hero.php
+msgid "Explain in one or two sentences who you help and what they get. Search engines and AI assistants quote this paragraph, so make it concrete."
+msgstr "Explica en una o dos frases a quién ayudas y qué obtiene. Los buscadores y los asistentes de IA citan este párrafo, así que sé concreto."
+
+#: patterns/hero.php
+msgid "Get in touch"
+msgstr "Escríbeme"
+
+#: patterns/hero.php
+msgid "See the work"
+msgstr "Ver los trabajos"
+
+#: patterns/latest-posts.php
+msgid "There are no posts yet."
+msgstr "Todavía no hay entradas."
+
+#: patterns/numbers.php
+msgid "40+"
+msgstr "40+"
+
+#: patterns/numbers.php
+msgid "Years of experience"
+msgstr "Años de experiencia"
+
+#: patterns/numbers.php
+msgid "250"
+msgstr "250"
+
+#: patterns/numbers.php
+msgid "Projects delivered"
+msgstr "Proyectos entregados"
+
+#: patterns/numbers.php
+msgid "98 %"
+msgstr "98 %"
+
+#: patterns/numbers.php
+msgid "Clients who come back"
+msgstr "Clientes que repiten"
+
+#: patterns/pricing.php
+msgid "Plans and prices"
+msgstr "Planes y precios"
+
+#: patterns/pricing.php
+msgid "Basic"
+msgstr "Básico"
+
+#: patterns/pricing.php
+msgid "Price per month"
+msgstr "Precio al mes"
+
+#: patterns/pricing.php
+msgid "What is included"
+msgstr "Lo que incluye"
+
+#: patterns/pricing.php
+msgid "Another item"
+msgstr "Otro elemento"
+
+#: patterns/pricing.php
+msgid "Support by email"
+msgstr "Soporte por correo electrónico"
+
+#: patterns/pricing.php
+msgid "Choose Basic"
+msgstr "Elegir Básico"
+
+#: patterns/pricing.php
+msgid "Professional"
+msgstr "Profesional"
+
+#: patterns/pricing.php
+msgid "Everything in Basic"
+msgstr "Todo lo del plan Básico"
+
+#: patterns/pricing.php
+msgid "What makes it worth more"
+msgstr "Lo que justifica la diferencia"
+
+#: patterns/pricing.php
+msgid "Priority support"
+msgstr "Soporte prioritario"
+
+#: patterns/pricing.php
+msgid "Choose Professional"
+msgstr "Elegir Profesional"
+
+#: patterns/pricing.php
+msgid "Custom"
+msgstr "A medida"
+
+#: patterns/pricing.php
+msgid "Price on request"
+msgstr "Precio a consultar"
+
+#: patterns/pricing.php
+msgid "Everything in Professional"
+msgstr "Todo lo del plan Profesional"
+
+#: patterns/pricing.php
+msgid "Tailored work"
+msgstr "Trabajo a medida"
+
+#: patterns/pricing.php
+msgid "A named contact"
+msgstr "Una persona de contacto"
+
+#: patterns/pricing.php
+msgid "Ask for a quote"
+msgstr "Pedir presupuesto"
+
+#: patterns/steps.php
+msgid "How it works"
+msgstr "Cómo funciona"
+
+#: patterns/steps.php
+msgid "First step: what the client does and what they receive."
+msgstr "Primer paso: qué hace el cliente y qué recibe."
+
+#: patterns/steps.php
+msgid "Second step: what you do, and how long it takes."
+msgstr "Segundo paso: qué haces tú y cuánto tardas."
+
+#: patterns/steps.php
+msgid "Third step: the result and what comes next."
+msgstr "Tercer paso: el resultado y lo que viene después."
+
+#: patterns/testimonials.php
+msgid "What clients say"
+msgstr "Lo que dicen los clientes"
+
+#: patterns/testimonials.php
+msgid "Write the client’s words as they said them: a specific result is worth more than praise."
+msgstr "Escribe las palabras del cliente tal como las dijo. Un resultado concreto vale más que un elogio."
+
+#: patterns/testimonials.php
+msgid "Name Surname, role and company"
+msgstr "Nombre Apellido, cargo y empresa"
+
+#: patterns/testimonials.php
+msgid "A second, different point of view: another sector, size or need."
+msgstr "Un segundo punto de vista distinto, de otro sector, tamaño o necesidad."
+
+#: patterns/post-meta.php
+msgctxt "Pattern title"
+msgid "Post byline"
+msgstr "Firma de la entrada"
+
+#: patterns/post-meta.php
+msgctxt "Pattern description"
+msgid "Author, publication date, last update and reading time of a post."
+msgstr "Autor, fecha de publicación, última actualización y tiempo de lectura de una entrada."
+
+#: patterns/post-meta.php
+msgid "Byline"
+msgstr "Firma"
+
+#: patterns/post-footer.php
+msgctxt "Pattern title"
+msgid "Post footer"
+msgstr "Pie de la entrada"
+
+#: patterns/post-footer.php
+msgctxt "Pattern description"
+msgid "Categories, tags, author box and links to the previous and next posts."
+msgstr "Categorías, etiquetas, ficha del autor y enlaces a las entradas anterior y siguiente."
+
+#: patterns/post-footer.php
+msgid "Categories: "
+msgstr "Categorías: "
+
+#: patterns/post-footer.php
+msgid "Tags: "
+msgstr "Etiquetas: "
+
+#: patterns/post-footer.php
+msgid "Written by"
+msgstr "Escrito por"
+
+#: patterns/post-footer.php
+msgid "More posts"
+msgstr "Más entradas"
+
+#: functions.php
+msgid "Updated:"
+msgstr "Actualizado:"

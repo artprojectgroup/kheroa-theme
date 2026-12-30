@@ -1,0 +1,36 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 3,
+  "title": "Editorial",
+  "slug": "editorial",
+  "settings": {
+    "typography": {
+      "fontFamilies": [
+        {
+          "slug": "system",
+          "name": "System",
+          "fontFamily": "Arial, Helvetica, sans-serif"
+        },
+        {
+          "slug": "mono",
+          "name": "Monospace",
+          "fontFamily": "ui-monospace, monospace"
+        },
+        {
+          "slug": "serif",
+          "name": "Serif",
+          "fontFamily": "Charter, 'Bitstream Charter', 'Sitka Text', Cambria, Georgia, serif"
+        }
+      ]
+    }
+  },
+  "styles": {
+    "elements": {
+      "heading": {
+        "typography": {
+          "fontFamily": "var:preset|font-family|serif"
+        }
+      }
+    }
+  }
+}
